@@ -8,8 +8,9 @@
 - [snoop](https://github.com/CrypticButter/snoop) — Clojure function instrumentation powered by malli schemas.
 
 #### University Projects
-- [idp-model](https://github.com/LuisThiamNye/idp-model) — Robot control algorithm in Clojure, including simulation and live visualisations.
+- [idp-model](https://github.com/LuisThiamNye/idp-model) — Robot control algorithm in Clojure, including simulation and live visualisers.
 - [idp-m207](https://github.com/greg-kurzepa/idp-m207) — Arduino C++ code for remote control and telemetry of the robot over Wi-Fi.
+- [FPGA RISC-V processor](https://github.com/LuisThiamNye/gb3-riscv-processor) - Optimising the performance of an existing processor design in Verilog.
 
 #### Miscellaneous
 - [chic](https://github.com/LuisThiamNye/chic) — experiments described in: [Adventures in Dynamic Software, Visualisations, Creating a JVM Language, UI, and More](https://luisthiamnye.substack.com/p/adventures-in-dynamic-software-visualisations)
