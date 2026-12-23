@@ -1,5 +1,7 @@
 ### Good Morning
 
+See [LuisThiamNye.com/projects](https://www.luisthiamnye.com/projects) for an extensive and detailed listing of my projects.
+
 #### Utilities
 - [Buttery Taskbar 2](https://github.com/LuisThiamNye/ButteryTaskbar2) — Properly hides the Windows taskbar until you press the Windows key or scroll at the screen edge.
 - [Character picker](https://github.com/CrypticButter/character-picker) — Quick and convenient Unicode character picker for Windows.
